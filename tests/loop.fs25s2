@@ -1,0 +1,10 @@
+start
+var id_n ~ 0 :
+{
+    read id_n :
+    while [ id_n > 0 ] {
+        print id_n * 2 :
+        set id_n ~ id_n - 1 :
+    }
+}
+trats

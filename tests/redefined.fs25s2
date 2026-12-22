@@ -1,0 +1,6 @@
+start
+var id_x ~ 1 id_x ~ 2 :
+{
+    print id_x :
+}
+trats

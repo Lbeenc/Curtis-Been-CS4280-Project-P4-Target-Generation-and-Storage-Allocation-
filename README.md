@@ -18,3 +18,6 @@ Notes:
 Output:
 - a.asm when compiling from stdin
 - <filebase>.asm when compiling from a file argument
+
+Tests:
+  make && tests/run.sh   (also runs on every push with GitHub Actions)
